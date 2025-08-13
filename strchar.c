@@ -10,7 +10,7 @@ char *stringchar(const char *str, int ch){
 	if (ch == 0) {
         	return (char *)str;
     }
-    	return NULL;  
+    	return 0;  
 }
 int main(){
 	char text[] = "Hello world";
