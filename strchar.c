@@ -18,7 +18,7 @@ int main(){
 
         char *res = stringchar(text, target);
 
-        if (res != NULL) {
+        if (res != 0) {
         	printf("Found %c at position %ld ", target, res - text);
     } 
 	else {
